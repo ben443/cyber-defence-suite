@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Sovereign",
+  "description": "Enterprise anti-hacking cyber defence suite for Australian corporations with real-time threat intelligence, AI endpoint anomaly detection, PII exfiltration prevention, automated incident response, and SIEM integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
